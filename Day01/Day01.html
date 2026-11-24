@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>배성현의 자기소개서</title>
+    <title>자기소개서</title>
     <!-- stylesheet: css 파일을 불러온다(외부css) -->
     <link rel="stylesheet" href="./resume_style.css">
 
@@ -255,10 +255,11 @@
     
     <hr>
 
-    <!-- 1. CSS 강제 덮어쓰기 스타일 추가 -->
+    <!-- 1. CSS 강제 덮어쓰기 스타일 추가 (두 번째 메뉴 ID도 함께 적용) -->
     <style>
         /* 왼쪽 끝 고정 및 기본 우측 정렬 해제 */
-        #navbarNavAltMarkup.drawer {
+        #navbarNavAltMarkup.drawer,
+        #navbarNavAltMarkupJS.drawer {
             position: fixed !important;
             top: 0 !important;
             left: 0 !important;
@@ -269,18 +270,21 @@
             margin: 0 !important;
             height: 100vh !important;
             max-height: 100vh !important;
-            transform: translateX(-100%) !important; /* 닫혀있을 때 왼쪽 화면 밖으로 숨김 */
+            transform: translateX(-100%) !important;
             transition: transform 0.3s ease-in-out !important;
         }
 
         /* 열렸을 때 제자리(왼쪽 끝)로 이동 */
         #navbarNavAltMarkup.drawer[open],
-        #navbarNavAltMarkup.drawer.show {
+        #navbarNavAltMarkup.drawer.show,
+        #navbarNavAltMarkupJS.drawer[open],
+        #navbarNavAltMarkupJS.drawer.show {
             transform: translateX(0) !important;
         }
 
-        /* X 닫기 버튼: 투명도 제거 및 완전한 검은색/회색 배경 대비 강제 적용 */
-        #navbarNavAltMarkup .btn-close {
+        /* X 닫기 버튼 스타일 */
+        #navbarNavAltMarkup .btn-close,
+        #navbarNavAltMarkupJS .btn-close {
             opacity: 1 !important;
             filter: none !important;
             background-color: #000000 !important;
@@ -291,11 +295,12 @@
             background-position: center !important;
             background-repeat: no-repeat !important;
             background-size: 14px 14px !important;
-            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e") !important;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e") !important;
         }
 
-        /* 마우스를 올렸을 때 더 진하게 반응 */
-        #navbarNavAltMarkup .btn-close:hover {
+        /* 마우스를 올렸을 때 반응 */
+        #navbarNavAltMarkup .btn-close:hover,
+        #navbarNavAltMarkupJS .btn-close:hover {
             background-color: #2b5fa5 !important;
             opacity: 1 !important;
         }
@@ -308,11 +313,10 @@
             </button>
             <a class="navbar-brand" href="#">AI헬스케어 HTML · CSS과제</a>
 
-            <!-- 인라인 스타일은 제거하고 위 <style>에서 일괄 제어 -->
             <dialog class="drawer drawer-start" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
                 <div class="drawer-header">
                     <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close" style="opacity: 1; color: #000000; background-color: #e9ecef; border-radius: 8px; padding: 8px; background-image: url(&quot;data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e&quot;);"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
                 </div>
                 <div class="drawer-body">
                     <div class="nav nav-pills navbar-nav">
@@ -329,16 +333,15 @@
 
     <nav class="navbar bg-1 fg-2">
         <div class="container-fluid justify-content-center gap-3">
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-label="Toggle navigation">
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkupJS" aria-controls="navbarNavAltMarkupJS" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon" aria-hidden="true"></span>
             </button>
             <a class="navbar-brand" href="#">AI헬스케어 JS과제</a>
 
-            <!-- 인라인 스타일은 제거하고 위 <style>에서 일괄 제어 -->
-            <dialog class="drawer drawer-start" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
+            <dialog class="drawer drawer-start" id="navbarNavAltMarkupJS" aria-labelledby="navbarNavAltMarkupJSLabel">
                 <div class="drawer-header">
-                    <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close" style="opacity: 1; color: #000000; background-color: #e9ecef; border-radius: 8px; padding: 8px; background-image: url(&quot;data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414z'/%3e%3c/svg%3e&quot;);"></button>
+                    <h5 class="drawer-title" id="navbarNavAltMarkupJSLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
                 </div>
                 <div class="drawer-body">
                     <div class="nav nav-pills navbar-nav">
