@@ -1,0 +1,18 @@
+#assignment {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.navbar .nav-link {
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    background-color: #0e3ad7;
+    color: #fff;
+    transform:  translateY(-3px);
+}
+.navbar .nav-link.active:hover {
+    transform: none;
+}

@@ -1,0 +1,184 @@
+#header {
+    font-size: large;
+    font-weight: bold;
+}
+#h2 {
+    background-color: rgb(9, 100, 165);
+
+}
+#out {
+    margin: 0 auto;
+    
+}
+#box {
+    background-color: rgb(9, 100, 165);
+    border:  2.5px solid black;
+    box-sizing: border-box;
+    text-align: center;
+    width: 100px;
+    margin: 0 auto 20px;
+    padding: 5px 15px;
+    border-radius: 15px;
+}
+#Introduce {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 5px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+}
+#GithubRespository{
+    background-clip: content-box;
+    border: 2.5px solid black;
+    text-align: center;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+}
+#AboutMe {
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 20px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+}
+
+/* 바탕(회색 영역) */
+#v-pills-tab {
+    background: #f1f5fb;
+    border-radius: 30px;     /* 알약 모양 */
+    padding: 8px;            /* 버튼과 바탕 사이 여백을 균일하게 */
+    gap: 4px;                /* 버튼 사이 간격 */
+}
+
+#v-pills-tab .nav-link.active {
+    background: #2b5fa5;   /* 선택된 탭 배경 (그라데이션이 싫을 때 background로 지정) */
+    color: #fff;
+    margin: 0;               /* 개별 margin 제거 (간격은 gap으로) */
+    border: none;            /* 검은 테두리 제거 */
+    border-radius: 999px;    /* 버튼도 알약 모양으로 */
+}
+
+#EduacationalBackground { 
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 20px 15px;
+    padding-bottom: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+    text-align: center;
+}
+#FuturePlans { 
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 20px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#FuturePlans .plan-text {
+  margin: 0 0 2px 0 !important;
+  line-height: 2;
+}
+
+#FuturePlans .plan-item {
+  margin-bottom: 10px;
+}
+
+#CoverLetter { 
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 20px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;   
+}
+
+#Github {
+    font-family: 'Times New Roman', Times, serif;
+    color: gray;
+    text-decoration: none;
+}
+
+#Github:hover {
+    text-decoration: underline;
+}
+
+.email-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 700px;
+}
+
+  /* 입력창 + 아이콘을 감싸는 박스 (사진 속 모양) */
+.form-control {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    border: 1px solid #d0d3d9;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.form-control:focus-within {
+    border-color: #2b5fa5;
+    box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.2);
+}
+
+  /* 입력창은 테두리 없이 투명하게 */
+.form-ghost {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #333;
+}
+
+.form-ghost::placeholder {
+    color: #6b7280;
+}
+
+  /* 아이콘은 오른쪽 끝 */
+.form-control i {
+    color: #333;
+    font-size: 16px;
+}
+
+button {
+    height: 44px;
+    padding: 0 18px;
+    border: 1px solid #d0d3d9;
+    border-radius: 10px;
+    background: #f5f6f8;
+    cursor: pointer;
+}
+
+#img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.avatar-custom {
+    --tblr-avatar-size: 9rem;
+    width: 9rem;
+    height: 9em;
+}
