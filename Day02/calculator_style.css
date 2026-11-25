@@ -1,0 +1,8 @@
+#calculator {
+    background-clip: content-box;
+    border: 2.5px solid black;
+    padding: 20px 15px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+}
